@@ -1,6 +1,6 @@
 # wespacker.co.uk
 
-Website for Wes Packer's consultancy (private, open-source AI and automation for charities, the public sector and small businesses), with a blog and a personal "Beyond work" page. Built with Eleventy and deployed to Cloudflare Workers (static assets) via Workers Builds. The site is static and uses no tracking, ads, or cookies.
+Website for Wes Packer: Guerrilla Training on the homepage (informal, hands-on help with good, mostly open-source tools), consultancy for bigger jobs at /bigger-jobs/, with a blog and a personal "Beyond work" page. Built with Eleventy and deployed to Cloudflare Workers (static assets) via Workers Builds. The site is static and uses no tracking, ads, or cookies.
 
 ## Local development
 

@@ -1,61 +1,77 @@
 ---
 layout: base.njk
+description: Guerrilla Training. Free, informal help for charities and community groups getting set up with good, mostly open-source tools.
 ---
+{%- set mailto = "mailto:" + site.email + "?subject=Guerrilla%20Training&body=Name%3A%0D%0AWhat%20I%27d%20like%20help%20with%3A%0D%0A" -%}
 <section class="hero">
-  <p class="eyebrow">{{ site.tagline }}</p>
-  <h1>Less admin, more mission.</h1>
-  <p class="lede">I set up affordable, private AI and automation for charities, the public sector and small businesses, so your people spend their time on the work that matters.</p>
-  <p><a class="button" href="mailto:{{ site.email }}?subject=Website%20enquiry">Get in touch</a></p>
+  <p class="eyebrow">Guerrilla Training</p>
+  <h1>Buy me a coffee. I'll show you how to use it.</h1>
+  <p class="lede">Free, informal help for charities and community groups getting set up with good tools. Secure messaging, encrypted email, automation, local AI, and open-source alternatives to the software you're paying too much for.</p>
+  <p><a class="button" href="#contact">Get in touch</a></p>
 </section>
 
-<section aria-labelledby="who">
-  <h2 id="who">Who I work with</h2>
-  <ul class="cards">
-    <li><h3>Charities</h3><p>Small teams with big missions, where every hour spent on admin is an hour not spent on the cause.</p></li>
-    <li><h3>Public sector</h3><p>Services that need to stay private, accountable and affordable, without being tied to one supplier.</p></li>
-    <li><h3>Small businesses and sole traders</h3><p>People who want the benefits of AI and automation without enterprise prices or a steep learning curve.</p></li>
+<section aria-labelledby="tools">
+  <h2 id="tools">What I can show you</h2>
+  <ul class="principles">
+    <li><strong>Signal</strong> for private messaging</li>
+    <li><strong>Encrypted email</strong>, such as Proton Mail</li>
+    <li><strong>Password managers</strong>, such as Bitwarden or Proton Pass</li>
+    <li><strong>Two-factor login</strong> on the accounts that matter</li>
+    <li><strong>n8n</strong> to automate the boring jobs</li>
+    <li><strong>Local AI</strong> that keeps your data on your own machine</li>
+    <li><strong>Open-source swaps</strong> for paid software</li>
+    <li><strong>Basic data protection</strong>: encrypting your laptop, backups, sensible settings</li>
   </ul>
-</section>
-
-<section aria-labelledby="why">
-  <h2 id="why">What I believe</h2>
-  <ul class="cards">
-    <li><h3>Your data, under your control</h3><p>Sovereign data means you decide where your information lives and who can reach it. I favour your own equipment, or UK and European hosting you choose, over handing it to whoever is biggest.</p></li>
-    <li><h3>Privacy and security from day one</h3><p>Security isn't a bolt-on. I build with the least access needed, encryption where it counts, and clear records of who holds what, so you can answer awkward questions with confidence.</p></li>
-    <li><h3>People before products</h3><p>The best investment is usually in your team's skills, not another licence. I'd rather leave you confident with tools you understand than tied into an expensive platform you can't change.</p></li>
-  </ul>
-</section>
-
-<section aria-labelledby="services">
-  <h2 id="services">What I do</h2>
-  <ul class="cards cards--pairs">
-    <li><h3>Automate the admin</h3><p>Find the repetitive tasks that eat your week, such as forms, emails, data entry and reporting, and make them run on their own.</p></li>
-    <li><h3>Private AI</h3><p>Set up AI tools that keep sensitive information under your control, including options that run on your own equipment.</p></li>
-    <li><h3>Open-source alternatives</h3><p>Recommend and set up well-supported open-source tools that cut licence costs and keep your data portable.</p></li>
-    <li><h3>Privacy and security reviews</h3><p>A plain-English look at where your data lives, who can access it and what would happen if something went wrong, with practical steps to fix the gaps.</p></li>
-    <li><h3>Skills and training</h3><p>Hands-on sessions and clear documentation that build your team's confidence, so you own what we build and aren't dependent on me or on any one supplier.</p></li>
-  </ul>
+  <p>Something else? Ask. If I don't know it, I'll say so.</p>
 </section>
 
 <section aria-labelledby="how">
-  <h2 id="how">How I work</h2>
-  <ul class="principles">
-    <li><strong>Private by default.</strong> Your data stays yours, and I only use what the job needs.</li>
-    <li><strong>Invest in people.</strong> Money spent on skills stays with your organisation. Money spent on licences leaves every year.</li>
-    <li><strong>No lock-in.</strong> Open standards and open-source tools wherever they fit, so you can walk away at any time.</li>
-    <li><strong>Affordable.</strong> The simplest thing that works, not the most expensive.</li>
-    <li><strong>Plain English.</strong> I bridge the gap between technical and non-technical people.</li>
-  </ul>
+  <h2 id="how">How it works</h2>
+  <ol class="steps">
+    <li><h3>Tell me what you want to use.</h3><p>Drop me a message with the tool and what you're trying to do.</p></li>
+    <li><h3>We meet.</h3><p>A café, your office, or a video call. You bring the coffee, or a cheese and onion sandwich.</p></li>
+    <li><h3>You leave set up.</h3><p>It's installed, it works, and you know how to use it.</p></li>
+  </ol>
 </section>
 
-<section aria-labelledby="about">
-  <h2 id="about">About me</h2>
-  <p>I'm Wes Packer. I've spent years in application management, automation and digital services, including work in local government. I enjoy making technology feel less intimidating and more useful, and helping people learn to look after it themselves.</p>
-  <p>There's more about me, including acting, writing and music, on my <a href="/beyond-work/">beyond work</a> page.</p>
+<section aria-labelledby="honest">
+  <h2 id="honest">The honest bit</h2>
+  <p>This is training, not a support desk. I'll get you up and running and show you how it works, then it's yours to run. I won't be on call afterwards.</p>
+  <p>I'll never ask for your passwords, and I won't handle your clients' or service users' data.</p>
+</section>
+
+<section aria-labelledby="who">
+  <h2 id="who">Who it's for</h2>
+  <p>It's free for charities and community groups. I've worked in the NHS, local government, a mental health charity and a university, so I know what tight budgets and data protection look like.</p>
+</section>
+
+<section aria-labelledby="cost">
+  <h2 id="cost">What it costs</h2>
+  <dl class="tiers">
+    <div>
+      <dt>Charities and community groups</dt>
+      {#- Add the wish list URL to src/_data/site.json ("wishlist") and the link appears here. #}
+      <dd>Free. Buy me a coffee, a pizza, or something off {% if site.wishlist %}<a href="{{ site.wishlist }}">my Amazon wish list</a>{% else %}my Amazon wish list{% endif %}.</dd>
+    </div>
+    <div>
+      <dt>Social enterprises</dt>
+      <dd>Negotiable, and cheaper and more flexible than for businesses.</dd>
+    </div>
+    <div>
+      <dt>Businesses and sole traders</dt>
+      <dd>Negotiable. Pop-up sessions are pay as you go; full days, on site or remote, are on a day rate.</dd>
+    </div>
+  </dl>
 </section>
 
 <section aria-labelledby="contact" class="contact">
-  <h2 id="contact">Let's talk</h2>
-  <p>Tell me what's taking up too much of your time. I'll tell you honestly whether I can help.</p>
-  <p><a class="button" href="mailto:{{ site.email }}?subject=Website%20enquiry">Email {{ site.email }}</a></p>
+  <h2 id="contact">Get in touch</h2>
+  <p>Email me with your name and what you'd like help with. No forms, no accounts. I only use your details to reply.</p>
+  <p><a class="button" href="{{ mailto }}">Email {{ site.email }}</a></p>
+</section>
+
+<section aria-labelledby="bigger" class="bigger">
+  <h2 id="bigger">For bigger jobs</h2>
+  <p>Need something bigger: a website, an automation project, or help planning how your organisation uses AI and open source? That's paid work. Get in touch and we'll talk it through.</p>
+  <p><a href="/bigger-jobs/">More about bigger jobs</a></p>
 </section>
