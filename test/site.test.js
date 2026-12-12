@@ -29,6 +29,10 @@ test("local links and assets exist", () => {
   for (const font of fonts) assert.ok(exists(font), font);
 });
 
+test("every page links to Mastodon, marked as Wes's own account", () => {
+  for (const { file, html } of pages) assert.match(html, /<footer[\s\S]*<a href="https:\/\/toot\.wales\/@wespacker" rel="me">/, file);
+});
+
 test("drawings are hidden from screen readers", () => {
   for (const { file, html } of pages) {
     for (const [tag] of html.matchAll(/<svg[^>]*>/g)) assert.match(tag, /aria-hidden="true"/, file);
@@ -39,7 +43,8 @@ test("every page has one h1 and the homepage has its drawings", () => {
   for (const { file, html } of pages) assert.equal(html.match(/<h1/g)?.length, 1, file);
   const home = readFileSync("_site/index.html", "utf8");
   assert.match(home, /class="stamp"[^>]*>\s*Free for charities/);
-  assert.equal(home.match(/<svg/g)?.length, 12); // mug, 8 tools, 3 steps
+  assert.equal(home.match(/<svg/g)?.length, 13); // mug, 9 tools, 3 steps
+  assert.match(home, /class="feature feature--art"[\s\S]*?Mastodon/);
 });
 
 // Colour pairs used for text: [text, background]
