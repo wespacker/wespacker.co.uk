@@ -4,36 +4,51 @@ description: Guerrilla Training. Free, informal help for charities and community
 ---
 {%- set mailto = "mailto:" + site.email + "?subject=Guerrilla%20Training&body=Name%3A%0D%0AWhat%20I%27d%20like%20help%20with%3A%0D%0A" -%}
 <section class="hero">
+  <div class="hero-text">
   <p class="eyebrow">Guerrilla Training</p>
   <h1>Buy me a coffee. I'll show you how to use it.</h1>
   <p class="lede">Free, informal help for charities and community groups getting set up with good tools. Secure messaging, encrypted email, automation, local AI, and open-source alternatives to the software you're paying too much for.</p>
   <p><a class="button" href="#contact">Get in touch</a></p>
+  </div>
+  <div class="hero-art">
+    {% include "art/mug.svg" %}
+    <p class="stamp">Free for charities</p>
+  </div>
 </section>
 
 <section aria-labelledby="tools">
   <h2 id="tools">What I can show you</h2>
-  <ul class="principles">
-    <li><strong>Signal</strong> for private messaging</li>
-    <li><strong>Encrypted email</strong>, such as Proton Mail</li>
-    <li><strong>Password managers</strong>, such as Bitwarden or Proton Pass</li>
-    <li><strong>Two-factor login</strong> on the accounts that matter</li>
-    <li><strong>n8n</strong> to automate the boring jobs</li>
-    <li><strong>Local AI</strong> that keeps your data on your own machine</li>
-    <li><strong>Open-source swaps</strong> for paid software</li>
-    <li><strong>Basic data protection</strong>: encrypting your laptop, backups, sensible settings</li>
+  <ul class="wall">
+    <li>{% include "art/signal.svg" %}<strong>Signal</strong> for private messaging</li>
+    <li>{% include "art/email.svg" %}<strong>Encrypted email<span class="visually-hidden">,</span></strong> such as Proton Mail</li>
+    <li>{% include "art/key.svg" %}<strong>Password managers<span class="visually-hidden">,</span></strong> such as Bitwarden or Proton Pass</li>
+    <li>{% include "art/phone.svg" %}<strong>Two-factor login</strong> on the accounts that matter</li>
+    <li>{% include "art/nodes.svg" %}<strong class="as-written">n8n</strong> to automate the boring jobs</li>
+    <li>{% include "art/local-ai.svg" %}<strong>Local AI</strong> that keeps your data on your own machine</li>
+    <li>{% include "art/swap.svg" %}<strong>Open-source swaps</strong> for paid software</li>
+    <li>{% include "art/shield.svg" %}<strong>Basic data protection<span class="visually-hidden">:</span></strong> encrypting your laptop, backups, sensible settings</li>
+    <li class="feature feature--art">{% include "art/mastodon.svg" %}
+      <div>
+        <strong>Mastodon<span class="visually-hidden">:</span></strong>
+        <p>Social media with no ads, run by independent communities instead of one big company.</p>
+        <p>I'm moving away from mainstream social media, including everything owned by Meta: Facebook, Instagram, Threads and WhatsApp. Mastodon is one of the social networks I can show you how to use instead.</p>
+        <p><a href="{{ site.mastodon }}" rel="me">Find me on Mastodon</a></p>
+      </div>
+    </li>
   </ul>
   <p>Something else? Ask. If I don't know it, I'll say so.</p>
 </section>
 
-<section aria-labelledby="how">
+<section aria-labelledby="how" class="loud">
   <h2 id="how">How it works</h2>
   <ol class="steps">
-    <li><h3>Tell me what you want to use.</h3><p>Drop me a message with the tool and what you're trying to do.</p></li>
-    <li><h3>We meet.</h3><p>A café, your office, or a video call. You bring the coffee, or a cheese and onion sandwich.</p></li>
-    <li><h3>You leave set up.</h3><p>It's installed, it works, and you know how to use it.</p></li>
+    <li>{% include "art/note.svg" %}<h3>Tell me what you want to use.</h3><p>Drop me a message with the tool and what you're trying to do.</p></li>
+    <li>{% include "art/sandwich.svg" %}<h3>We meet.</h3><p>A café, your office, or a video call. You bring the coffee, or a cheese and onion sandwich.</p></li>
+    <li>{% include "art/laptop.svg" %}<h3>You leave set up.</h3><p>It's installed, it works, and you know how to use it.</p></li>
   </ol>
 </section>
 
+<div class="notes">
 <section aria-labelledby="honest">
   <h2 id="honest">The honest bit</h2>
   <p>This is training, not a support desk. I'll get you up and running and show you how it works, then it's yours to run. I won't be on call afterwards.</p>
@@ -42,10 +57,11 @@ description: Guerrilla Training. Free, informal help for charities and community
 
 <section aria-labelledby="who">
   <h2 id="who">Who it's for</h2>
-  <p>It's free for charities and community groups. I've worked in the NHS, local government, a mental health charity and a university, so I know what tight budgets and data protection look like.</p>
+  <p>It's free for charities and community groups. I've been a software and web developer for twenty-five years, and I've worked in the NHS, local government, a mental health charity and a university, so I know what tight budgets and data protection look like.</p>
 </section>
+</div>
 
-<section aria-labelledby="cost">
+<section aria-labelledby="cost" class="board">
   <h2 id="cost">What it costs</h2>
   <dl class="tiers">
     <div>
@@ -65,6 +81,7 @@ description: Guerrilla Training. Free, informal help for charities and community
 </section>
 
 <section aria-labelledby="contact" class="contact">
+  <div class="portrait"><img src="/images/wes.webp" width="380" height="380" loading="lazy" alt="Wes Packer"></div>
   <h2 id="contact">Get in touch</h2>
   <p>Email me with your name and what you'd like help with. No forms, no accounts. I only use your details to reply.</p>
   <p><a class="button" href="{{ mailto }}">Email {{ site.email }}</a></p>

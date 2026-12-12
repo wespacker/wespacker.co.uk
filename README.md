@@ -8,6 +8,7 @@ Website for Wes Packer: Guerrilla Training on the homepage (informal, hands-on h
 npm install
 npm start      # dev server at http://localhost:8080
 npm run build  # outputs to _site/
+npm test       # builds, then checks links, contrast and the no-scripts rule
 ```
 
 ## Writing a post
@@ -22,6 +23,12 @@ Post body here.
 ```
 
 The date comes from the filename. The post shows up on /blog/ automatically.
+
+## The look
+
+A hand-printed café poster. Colours are set at the top of `src/style.css`, with a dark version just below. Drawings are SVGs in `src/_includes/art/`. Fonts are self-hosted in `src/fonts/` under the SIL Open Font License.
+
+Photos are in `src/images/`. To change the profile picture, replace `wes.webp` with another square image; it is used on the homepage and Bigger jobs.
 
 ## Cloudflare Workers Builds settings
 

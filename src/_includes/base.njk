@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if title %}{{ title }} · {{ site.title }}{% else %}{{ site.title }} · Guerrilla Training{% endif %}</title>
   <meta name="description" content="{{ description or site.description }}">
+  <link rel="preload" href="/fonts/league-gothic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <header>
+  <header class="site-header">
     <a href="/" class="site-title">{{ site.title }}</a>
     <nav aria-label="Main">
       <a href="/#tools">Guerrilla Training</a>
@@ -21,8 +22,9 @@
   <main>
     {{ content | safe }}
   </main>
-  <footer>
+  <footer class="site-footer">
     <p>{{ site.tagline }}</p>
+    <p><a href="{{ site.mastodon }}" rel="me">Find me on Mastodon</a></p>
     <p>This site has no trackers, ads or cookies, and collects no data.</p>
   </footer>
 </body>
