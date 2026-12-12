@@ -51,7 +51,7 @@ test("every page has one h1 and the homepage has its drawings", () => {
 const pairs = [
   ["ink", "paper"], ["soft", "paper"], ["link", "paper"],
   ["hero-ink", "hero"], ["loud-ink", "loud"], ["board-ink", "board"], ["board-title", "board"],
-  ["card-ink", "card"], ["coffee", "mustard"], ["cream", "red"], ["cream", "coffee"],
+  ["card-ink", "card"], ["char", "oat"], ["cream", "rust"], ["cream", "char"], ["rust", "card"],
   ["button-ink", "button"], ["hero", "hero-ink"],
 ];
 const tokens = (block) => Object.fromEntries([...block.matchAll(/--([\w-]+):\s*(#[0-9a-f]{6})/g)].map((m) => [m[1], m[2]]));

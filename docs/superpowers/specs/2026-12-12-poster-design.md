@@ -70,3 +70,7 @@ is welcome later, but the design must be complete without one.
   piece on Ch'an Buddhism. This replaces the "no copy rewrites" non-goal for that page.
 - A portrait on the homepage and Bigger jobs.
 - Wes confirmed on 2026-12-12 that all photos have permission.
+
+## Update: colours
+
+Wes chose a more muted scheme, "Oats and rust", from six mock-ups: near-black ink, rust and oatmeal on warm paper. It replaces the coffee, tomato red and mustard described above. The values are at the top of `src/style.css`.

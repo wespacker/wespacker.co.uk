@@ -1,5 +1,5 @@
-/* Hand-printed café poster: warm paper, coffee ink, blocks of tomato red and
-   mustard, tall strike-poster capitals. Drawings live in _includes/art; their colour sits
+/* Hand-printed café poster: warm paper, near-black ink, blocks of rust and
+   oatmeal, tall strike-poster capitals. Drawings live in _includes/art; their colour sits
    slightly off the ink lines, like a print that slipped. */
 @font-face {
   font-family: "League Gothic";
@@ -20,31 +20,31 @@
 
 :root {
   /* The inks: the same in light and dark mode */
-  --coffee: #2e1a10;
-  --cream: #fbf3e2;
-  --red: #c5301c;
-  --mustard: #f0b32e;
+  --char: #2b2724;
+  --cream: #faf7f0;
+  --rust: #8f4a31;
+  --oat: #ddd2bf;
 
   /* Where they go */
-  --paper: #f6eedd;
-  --ink: #2e1a10;
-  --soft: #68503f;
-  --link: #a82614;
-  --rule: #2e1a10;
-  --hero: #f0b32e;
-  --hero-ink: #2e1a10;
-  --dots: #e2a01b;
-  --loud: #c5301c;
-  --loud-ink: #fbf3e2;
-  --board: #2e1a10;
-  --board-ink: #fbf3e2;
-  --board-title: #f0b32e;
-  --card: #fffaf0;
-  --card-ink: #2e1a10;
-  --outline: #2e1a10;
-  --saucer: #fbf3e2;
-  --button: #c5301c;
-  --button-ink: #fbf3e2;
+  --paper: #f5f1e8;
+  --ink: #2b2724;
+  --soft: #635a50;
+  --link: #8f4a31;
+  --rule: #2b2724;
+  --hero: #ddd2bf;
+  --hero-ink: #2b2724;
+  --dots: #d0c3ad;
+  --loud: #8f4a31;
+  --loud-ink: #faf7f0;
+  --board: #2b2724;
+  --board-ink: #faf7f0;
+  --board-title: #ddd2bf;
+  --card: #faf7f0;
+  --card-ink: #2b2724;
+  --outline: #2b2724;
+  --saucer: #faf7f0;
+  --button: #8f4a31;
+  --button-ink: #faf7f0;
 
   --display: "League Gothic", "Arial Narrow", Impact, sans-serif;
   --gutter: max(1.25rem, calc((100% - 70rem) / 2));
@@ -52,19 +52,19 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #1c110b;
-    --ink: #f6eedd;
-    --soft: #cbb8a2;
-    --link: #f5bd48;
-    --rule: #6b4a35;
-    --hero: #331d12;
-    --hero-ink: #f0b32e;
-    --dots: #40271a;
-    --loud: #8f2213;
-    --board: #120a06;
-    --card: #f6eedd;
-    --outline: #f6eedd;
-    --saucer: #f0b32e;
+    --paper: #1b1816;
+    --ink: #f5f1e8;
+    --soft: #c4b8a6;
+    --link: #e3a78c;
+    --rule: #655a4f;
+    --hero: #37302a;
+    --hero-ink: #ddd2bf;
+    --dots: #443b34;
+    --loud: #6e3826;
+    --board: #110f0d;
+    --card: #f5f1e8;
+    --outline: #f5f1e8;
+    --saucer: #ddd2bf;
   }
 }
 
@@ -198,7 +198,7 @@ main > .hero--stage { padding-block: 0; padding-left: 0; }
 
 .hero-art { position: relative; max-width: 30rem; width: 100%; margin-inline: auto; }
 .mug { display: block; width: 100%; overflow: visible; }
-.mug-body { fill: var(--red); }
+.mug-body { fill: var(--rust); }
 .mug-saucer { fill: var(--saucer); }
 .mug-coffee { fill: #6b3a1f; }
 .mug-line { fill: none; stroke: var(--outline); stroke-width: 12; stroke-linejoin: round; stroke-linecap: round; }
@@ -217,8 +217,8 @@ main > .hero--stage { padding-block: 0; padding-left: 0; }
   padding: 1rem;
   border-radius: 50%;
   background: var(--cream);
-  color: var(--coffee);
-  outline: 3px dashed var(--coffee);
+  color: var(--char);
+  outline: 3px dashed var(--char);
   outline-offset: -11px;
   font-size: 1.9rem;
   line-height: 1;
@@ -228,8 +228,8 @@ main > .hero--stage { padding-block: 0; padding-left: 0; }
 
 /* Drawings */
 .art { display: block; width: 5.5rem; height: 5.5rem; margin-bottom: 1rem; overflow: visible; }
-.art-fill { fill: var(--art, var(--mustard)); }
-.art-line { fill: none; stroke: var(--art-ink, var(--coffee)); stroke-width: 5; stroke-linejoin: round; stroke-linecap: round; }
+.art-fill { fill: var(--art, var(--oat)); }
+.art-line { fill: none; stroke: var(--art-ink, var(--char)); stroke-width: 5; stroke-linejoin: round; stroke-linecap: round; }
 
 /* Noticeboard wall of wonky cards */
 .wall {
@@ -256,10 +256,10 @@ main > .hero--stage { padding-block: 0; padding-left: 0; }
 .wall p { margin: 0; }
 .wall p + p { margin-top: 0.5rem; }
 .wall a { color: inherit; font-weight: 700; }
-.wall li:nth-child(4n + 2) { background: var(--mustard); --art: var(--cream); }
-.wall li:nth-child(4n + 3) { background: var(--red); color: var(--cream); --art: var(--mustard); }
-.wall li:nth-child(4n + 1) { --art: var(--red); }
-.wall li:nth-child(4n) { background: var(--coffee); color: var(--cream); --art: var(--red); --art-ink: var(--cream); }
+.wall li:nth-child(4n + 2) { background: var(--oat); --art: var(--cream); }
+.wall li:nth-child(4n + 3) { background: var(--rust); color: var(--cream); --art: var(--oat); }
+.wall li:nth-child(4n + 1) { --art: var(--rust); }
+.wall li:nth-child(4n) { background: var(--char); color: var(--cream); --art: var(--rust); --art-ink: var(--cream); }
 
 /* A wide card with a photo */
 .wall .feature {
@@ -270,22 +270,22 @@ main > .hero--stage { padding-block: 0; padding-left: 0; }
   align-items: center;
   rotate: -0.6deg;
 }
-.wall li.feature--wide { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); background: var(--mustard); color: var(--coffee); }
+.wall li.feature--wide { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); background: var(--oat); color: var(--char); }
 /* A small, low-resolution snapshot: keep it small and let the words be big */
-.wall li.feature--snap { grid-template-columns: 17rem minmax(0, 1fr); background: var(--red); color: var(--cream); }
+.wall li.feature--snap { grid-template-columns: 17rem minmax(0, 1fr); background: var(--rust); color: var(--cream); }
 /* A wide card with a drawing */
 .wall li.feature--art { grid-template-columns: 15rem minmax(0, 1fr); }
 .feature--art .art { width: min(100%, 15rem); height: auto; margin: 0; }
 .feature--art strong { font-size: clamp(2.6rem, 6vw, 4rem); }
 .feature--art p { max-width: 42rem; }
-.feature img { display: block; width: 100%; height: auto; border: 4px solid var(--coffee); }
+.feature img { display: block; width: 100%; height: auto; border: 4px solid var(--char); }
 .feature figure { margin: 0; }
 .feature figcaption { margin-top: 1rem; font-size: 2.1rem; line-height: 1.05; text-wrap: balance; }
-.credit { display: table; margin-top: 0.75rem; padding: 0.3rem 0.8rem; background: var(--red); color: var(--cream); font-size: 1.6rem; rotate: -1.5deg; }
+.credit { display: table; margin-top: 0.75rem; padding: 0.3rem 0.8rem; background: var(--rust); color: var(--cream); font-size: 1.6rem; rotate: -1.5deg; }
 /* Small pictures, stuck on like instant prints */
 .feature .snapshot, .feature--snap img { width: min(100%, 17rem); border: 10px solid var(--cream); border-bottom-width: 34px; rotate: -3deg; }
-.feature .snapshot { margin-top: 1.5rem; box-shadow: 4px 4px 0 var(--coffee); rotate: 2.5deg; }
-.film-credit { margin-top: 2rem; padding-top: 1.25rem; border-top: 6px solid var(--red); }
+.feature .snapshot { margin-top: 1.5rem; box-shadow: 4px 4px 0 var(--char); rotate: 2.5deg; }
+.film-credit { margin-top: 2rem; padding-top: 1.25rem; border-top: 6px solid var(--rust); }
 .film-credit img { margin-bottom: 1.25rem; }
 .film-credit .role { font-size: 2.1rem; line-height: 1.05; }
 .feature h3 { font-size: clamp(2.6rem, 6vw, 4rem); }
@@ -302,7 +302,7 @@ main > .hero--stage { padding-block: 0; padding-left: 0; }
   counter-reset: step;
 }
 .steps li { position: relative; counter-increment: step; }
-.steps .art { width: 100%; height: 11rem; padding: 1.5rem; background: var(--cream); border: 4px solid var(--coffee); }
+.steps .art { width: 100%; height: 11rem; padding: 1.5rem; background: var(--cream); border: 4px solid var(--char); }
 .steps li::before {
   content: counter(step);
   position: absolute;
@@ -313,10 +313,10 @@ main > .hero--stage { padding-block: 0; padding-left: 0; }
   place-items: center;
   width: 3.25rem;
   height: 3.25rem;
-  border: 4px solid var(--coffee);
+  border: 4px solid var(--char);
   border-radius: 50%;
-  background: var(--mustard);
-  color: var(--coffee);
+  background: var(--oat);
+  color: var(--char);
   font-size: 1.9rem;
   line-height: 1;
 }
@@ -332,7 +332,7 @@ main > .hero--stage { padding-block: 0; padding-left: 0; }
   padding: 0;
   list-style: none;
 }
-.timeline li { padding-top: 1rem; border-top: 8px solid var(--mustard); }
+.timeline li { padding-top: 1rem; border-top: 8px solid var(--oat); }
 .timeline h3 { font-size: clamp(3.5rem, 8vw, 5.5rem); line-height: 0.95; }
 .timeline p { margin: 0; }
 
@@ -367,8 +367,8 @@ main > .hero--stage { padding-block: 0; padding-left: 0; }
 /* Two pinned notes, side by side */
 .notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 3rem 4rem; }
 .notes h2 { margin-bottom: 1rem; }
-.notes section { padding-top: 1.5rem; border-top: 8px solid var(--red); }
-.notes section + section { border-color: var(--mustard); }
+.notes section { padding-top: 1.5rem; border-top: 8px solid var(--rust); }
+.notes section + section { border-color: var(--oat); }
 
 /* Café menu board */
 .board { background: var(--board); color: var(--board-ink); }
@@ -385,12 +385,12 @@ main > .hero--stage { padding-block: 0; padding-left: 0; }
 .contact { background: var(--hero); color: var(--hero-ink); text-align: center; }
 .contact p { margin-inline: auto; }
 
-/* Wes, printed in mustard ink: the photo is multiplied over the colour */
+/* Wes: a round photo by the contact details, a square print on Bigger jobs */
 .portrait {
   width: 12rem;
   border: 5px solid var(--outline);
   border-radius: 50%;
-  background: var(--mustard);
+  background: var(--oat);
   overflow: hidden;
 }
 .portrait img { display: block; width: 100%; height: auto; }
@@ -409,8 +409,8 @@ main > .hero--stage { padding-block: 0; padding-left: 0; }
   list-style: none;
 }
 .cards--pairs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); }
-.cards li { padding-top: 1.25rem; border-top: 8px solid var(--mustard); }
-.cards li:nth-child(even) { border-color: var(--red); }
+.cards li { padding-top: 1.25rem; border-top: 8px solid var(--oat); }
+.cards li:nth-child(even) { border-color: var(--rust); }
 .cards p { margin: 0; }
 .principles { max-width: 50rem; margin: 0; padding: 0; list-style: none; }
 .principles li { padding: 1rem 0; border-top: 3px solid var(--rule); }
