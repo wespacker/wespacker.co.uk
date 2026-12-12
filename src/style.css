@@ -90,7 +90,7 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 
 /* Everything set in poster capitals */
 h1, h2, h3, .site-title, .hero .eyebrow, .stamp, .wall strong, .feature figcaption, .credit,
-.steps li::before, .tiers dt, .posts a, .press blockquote {
+.steps li::before, .tiers dt, .posts a, .press blockquote, .film-credit .role {
   font-family: var(--display);
   font-weight: 400;
   text-transform: uppercase;
@@ -279,6 +279,8 @@ main > .hero--stage { padding-block: 0; padding-left: 0; }
 /* Small pictures, stuck on like instant prints */
 .feature .snapshot, .feature--snap img { width: min(100%, 17rem); border: 10px solid var(--cream); border-bottom-width: 34px; rotate: -3deg; }
 .feature .snapshot { margin-top: 1.5rem; box-shadow: 4px 4px 0 var(--coffee); rotate: 2.5deg; }
+.film-credit { margin-top: 2rem; padding-top: 1.25rem; border-top: 6px solid var(--red); }
+.film-credit .role { font-size: 2.1rem; line-height: 1.05; }
 .feature h3 { font-size: clamp(2.6rem, 6vw, 4rem); }
 
 /* How it works */
