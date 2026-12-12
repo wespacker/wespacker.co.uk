@@ -6,7 +6,8 @@
   "description": "Wes Packer - personal site and blog",
   "scripts": {
     "build": "eleventy",
-    "start": "eleventy --serve"
+    "start": "eleventy --serve",
+    "test": "eleventy --quiet && node --test test/*.test.js"
   },
   "engines": {
     "node": ">=22"

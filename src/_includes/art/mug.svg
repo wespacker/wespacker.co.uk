@@ -1,0 +1,19 @@
+<svg class="mug" viewBox="0 0 480 520" aria-hidden="true" focusable="false">
+  <g class="steam">
+    <path d="M150 170c-34-34 30-56 0-96s16-48 10-62"/>
+    <path d="M222 170c-34-34 30-56 0-96s16-48 10-62"/>
+    <path d="M294 170c-34-34 30-56 0-96s16-48 10-62"/>
+  </g>
+  <g transform="translate(12 12)">
+    <path class="mug-saucer" d="M20 446h404c-22 40-76 54-202 54S42 486 20 446z"/>
+    <path class="mug-body" d="M66 216h312v96c0 92-48 134-156 134S66 404 66 312z"/>
+  </g>
+  <path class="mug-coffee" d="M66 216c0-40 312-40 312 0s-312 40-312 0z"/>
+  <path class="mug-shine" d="M100 284c0 62 12 90 42 112"/>
+  <g class="mug-line">
+    <path d="M66 216v96c0 92 48 134 156 134s156-42 156-134v-96"/>
+    <ellipse cx="222" cy="216" rx="156" ry="30"/>
+    <path d="M378 250c104-22 108 132-14 124M376 284c50-10 52 62-4 58"/>
+    <path d="M20 446h404c-22 40-76 54-202 54S42 486 20 446z"/>
+  </g>
+</svg>

@@ -62,3 +62,11 @@ The only new wording is the "Free for charities" stamp, which restates the offer
 
 Exact shades, font choice, drawing details, spacing and breakpoints. A photo of Wes
 is welcome later, but the design must be complete without one.
+
+## Added during the build, at Wes's request
+
+- Lettering changed to League Gothic capitals with Source Sans 3 for reading text.
+- Beyond work gained new content: photos, a profile timeline, a Press section and a
+  piece on Ch'an Buddhism. This replaces the "no copy rewrites" non-goal for that page.
+- A portrait on the homepage and Bigger jobs.
+- Wes confirmed on 2026-12-12 that all photos have permission.
